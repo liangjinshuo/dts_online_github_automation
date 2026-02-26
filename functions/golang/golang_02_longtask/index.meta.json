@@ -3,14 +3,16 @@
   "apiName": "golang_02_longtask",
   "label": {
     "zh_CN": "golang_02_longtask",
-    "en_US": ""
+    "en_US": null
   },
   "description": {
     "zh_CN": "自定义函数",
     "en_US": "Custom Function"
   },
+  "isPublicAPI": false,
+  "frontendSDKInvokable": false,
   "longTaskMode": true,
-  "frontendSDKInvokable": true,
+  "fromAgent": false,
   "input": [],
   "output": []
 }
